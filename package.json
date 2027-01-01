@@ -25,11 +25,11 @@
     "fix": "ultracite fix"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.4.4",
+    "@biomejs/biome": "^2.6.12",
     "@changesets/cli": "^2.29.8",
     "@vitest/coverage-v8": "^4.0.18",
     "knip": "^5.85.0",
-    "turbo": "^2.8.12",
+    "turbo": "^2.11.18",
     "typescript": "^5.9.3",
     "ultracite": "7.2.4",
     "vitest": "^4.0.18"
